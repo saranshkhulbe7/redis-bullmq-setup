@@ -1,0 +1,6 @@
+How to add a new task
+
+- add TaskType key, task payload zod schema, and map payload schema in src/queue/types.ts
+- add task type key and handler mapping in src/queue/registry.ts
+- add enqueuer in src/queue/enqueuers.ts
+- add handler in src/queue/handlers
